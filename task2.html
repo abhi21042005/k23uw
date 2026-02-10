@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Form practice</h1>
+   <form action="" method="get" oninput="result.value = Number(a.value)+Number(b.value)">
+
+     <label for="uname">Enter user name:</label>
+        <input type="text" id="uname" name="username" siz="60" maxlenght="3" placeholder="Enter username" required>  <br>
+
+        <label for="pass">Enter password:</label>
+        <input type="password" id="pass" name="pass" autofocus><br>
+
+        <label for="email">Enter Email:</label>
+        <input type="email" id="email" name="email"><br>
+         
+        <label for="Gender">Enter your Gender:</label>
+        <input type="radio" name="gender" value="male"> Male 
+        <input type="radio" name="gender" value="female"> Female
+             <br>
+        <label for="Program">SELECT YOUR COURSE</label> <br>
+        <input type="radio" id="course1" name="course" value="Mba">
+        <label for="course1">MBA</label><br>
+
+        <input type="radio" id="course2" name="course" value="B.tech">
+        <label for="course2">B.tech</label><br>
+
+         <input type="radio" id="course3" name="course" value="Bba">
+         <label for="course3">BBA</label><br>
+          
+         <P> Write review:</P>
+         <textarea name="review" id="review" rows="10" cols="10"> </textarea>
+           <br> 
+           <p>choose your State:</p>
+           <select name="state" id="state" size="2" multiple>
+            <option value="punjab">Punjab</option>
+            <option value="himachal">Himachal</option>
+            <option value="jammu" selected >jammu</option>
+            <label for="filefield">Select File</label>
+            <input type="file" name="filefield" id="filefield" accept="application/pdf">
+            <br>
+            <input type="submit" name="submitbtn" id="submitbtn">
+            <input type="reset" name="resetbtn" id="resetbtn">
+            <input type="image" name="imagebtn" id="imagebtn" src="https://pngtree.com/so/submit-button" width="100" height="100">
+            <br>
+            <input type="Date" name="date" >
+            <br>
+            <input type="calender" name="calender">
+            <br>
+             <input type="color" name="color" id="color">
+             <br>
+             <input type="range" name="range" id="range" min="0" max="20">
+             <br>
+             <input type="url" name="urlid" id="namespace" placeholder="Enter url" >
+             <br>
+             <input type="tel" name="telid" id="telid" placeholder="enter number">
+             <br>
+             <input type="search" name="searchid" id="searchid" >
+             <br>
+             <input type="number" name="numberid" id= "numberid" min="0" max="22" step="3">
+             <br>
+
+             
+             <input list="courses">
+             <datalist id="courses">
+             <option>btech</option>
+             <option>bcom</option>
+             <option>mtech</option>
+             <option>bca</option>
+             </datalist>
+
+             <br>
+             
+             <p>Addition of two numbrs</p>
+             <input type="number" name="a" id="a" value="0">
+             +
+             <input type="number" name="b" id="b" value="0">
+             <output name="result"></output>
+
+             
+
+
+
+           </select>
+
+
+</form>
+
+       
+
+    </form>
+</body>
+</html>

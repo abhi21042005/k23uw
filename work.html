@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Theme</title>
+    <style>
+        body{
+            margin: 0px;
+        }
+        #cont1{
+            border: 2px solid;
+            background-color: rgb(173, 130, 238);
+            position: sticky;
+            width: 100%;
+            top: 1px;
+            text-align: center;
+        }
+        #cont2{
+            height: 100vh;
+            width: 100%;
+            border: 1px solid;
+            color: rgb(255, 240, 242);
+            background-color: rgb(61, 61, 61);
+            display: grid;
+            grid-template-rows: 220px;
+            grid-template-columns: auto auto auto;
+            grid-auto-rows: 150px;
+        }
+        .img-box{
+            overflow: hidden;
+        }
+        .img-box img{
+            height: 100%;
+            width:100%;
+            object-fit:cover;
+        }
+        .grid-item1{
+            background-color: rgb(242, 11, 11);
+            border: 1px solid black;
+        }
+        .vid-box{
+            overflow: hidden;
+        }
+        .vid-box video{
+            height: 100%;
+            width: 100%;
+        }
+        #item4{
+            grid-column: 1 / span 2;  
+        }
+        #item6{
+            height: 175px;
+            background-color: rgb(61, 61, 61);
+        }
+        #item5{
+            background-color: rgb(61, 61, 61);
+        }
+        #item7{
+            grid-column: 2 / span 2;
+            height: 175px;
+            background-color: rgb(61, 61, 61);
+        }
+        #cont5{
+            border: 2px solid;
+            width: 100%;
+            text-align: center;
+            color: white;
+            background-color: rgb(10, 124, 218);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="cont1">Anime Hub 🎌</div>
+
+    <div id="cont2">
+        <div class="grid-item1 img-box">
+            <img src="images/1330845.png">
+        </div>
+
+        <div class="grid-item1 img-box">
+            <img src="images/415519.jpg">
+        </div>
+
+        <div class="grid-item">
+<pre>
+Anime Info:
+Title: Attack on Titan
+Genre: Action, Dark Fantasy
+Creator: Hajime Isayama
+Studio: MAPPA
+First Aired: 2013
+Status: Completed
+</pre>
+        </div>
+
+            <div class="grid-item1 vid-box" id="item4">
+                <video controls width="400" height="200"
+                 poster=" "source src="video/186326-877653666_small (1).mp4">
+                </video>
+            </div>
+
+        <div class="grid-item1" id="item5">
+<pre>
+Anime Stats:
+Episodes: 87
+IMDb Rating: 9.1/10
+Popular Characters:
+• Eren Yeager
+• Mikasa Ackerman
+• Levi Ackerman
+</pre>
+        </div>
+
+        <div class="grid-item1" id="item6">
+<address>
+<pre>
+Anime Studio:
+MAPPA Studios
+Location: Tokyo, Japan
+Official Site: www.mappa.co.jp
+Streaming: Netflix, Crunchyroll
+</pre>
+</address>
+        </div>
+
+        <div class="grid-item1" id="item7">
+<pre>
+Description:
+Attack on Titan follows humanity fight
+for survival against gigantic humanoid
+creatures called Titans. The story explores
+freedom, sacrifice, war, and human nature.
+</pre>
+        </div>
+    </div>
+
+    <div id="cont5">© 2026 Anime Fan Page</div>
+
+</body>
+</html>
